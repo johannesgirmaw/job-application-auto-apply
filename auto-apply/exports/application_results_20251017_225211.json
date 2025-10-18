@@ -1,0 +1,88 @@
+{
+  "export_date": "2025-10-17T22:52:11.908597",
+  "user_profile": {
+    "first_name": "Your",
+    "last_name": "Name",
+    "email": "your.email@example.com",
+    "phone": "+1-555-123-4567",
+    "linkedin_url": "https://linkedin.com/in/yourprofile",
+    "portfolio_url": "https://yourportfolio.com",
+    "github_url": "https://github.com/yourprofile",
+    "resume_path": "resumes/resume.pdf",
+    "cover_letter_template": null
+  },
+  "stats": {
+    "total_applications": 4,
+    "successful_applications": 0,
+    "failed_applications": 3,
+    "manual_required": 0,
+    "total_processing_time": 16.145010232925415,
+    "average_processing_time": 4.036252558231354,
+    "ats_breakdown": {
+      "ashbyhq": 3
+    },
+    "complexity_breakdown": {
+      "easy": 4
+    }
+  },
+  "applications": [
+    {
+      "job_id": "Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_8348428950615827888",
+      "status": "failed",
+      "ats_platform": "ashbyhq",
+      "complexity_level": "easy",
+      "applied_at": null,
+      "error_message": "Could not find or click apply button",
+      "retry_count": 0,
+      "form_fields_detected": [],
+      "form_fields_filled": [],
+      "screenshots": [
+        "screenshots/initial_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_8348428950615827888_1760730179.png"
+      ],
+      "processing_time": 3.9172797203063965
+    },
+    {
+      "job_id": "Notion_Business Development Representative, Enterprise, DACHDublin, Ireland_3266435584413136069",
+      "status": "failed",
+      "ats_platform": "ashbyhq",
+      "complexity_level": "easy",
+      "applied_at": null,
+      "error_message": "Timeout 10000ms exceeded.",
+      "retry_count": 0,
+      "form_fields_detected": [],
+      "form_fields_filled": [],
+      "screenshots": [
+        "screenshots/error_Notion_Business Development Representative, Enterprise, DACHDublin, Ireland_3266435584413136069_1760730508.png"
+      ],
+      "processing_time": 10.51687479019165
+    },
+    {
+      "job_id": "test_123",
+      "status": "pending",
+      "ats_platform": null,
+      "complexity_level": "easy",
+      "applied_at": null,
+      "error_message": null,
+      "retry_count": 0,
+      "form_fields_detected": [],
+      "form_fields_filled": [],
+      "screenshots": [],
+      "processing_time": null
+    },
+    {
+      "job_id": "Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_-2994714300562604916",
+      "status": "failed",
+      "ats_platform": "ashbyhq",
+      "complexity_level": "easy",
+      "applied_at": null,
+      "error_message": "Could not find or click apply button",
+      "retry_count": 0,
+      "form_fields_detected": [],
+      "form_fields_filled": [],
+      "screenshots": [
+        "screenshots/initial_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_-2994714300562604916_1760730731.png"
+      ],
+      "processing_time": 1.7108557224273682
+    }
+  ]
+}
