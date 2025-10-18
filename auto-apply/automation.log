@@ -1,0 +1,294 @@
+2025-10-17 16:57:07 | ERROR    | utils:validate_resume_file:127 - Resume file not found: https://resume.io/app/auth/sign-in
+2025-10-17 17:00:44 | ERROR    | utils:validate_resume_file:127 - Resume file not found: https://drive.google.com/file/d/1b_KdJvw1-HAF4YPh8UUNY6tysnB3rhKt/view?usp=sharing
+2025-10-17 17:01:53 | ERROR    | utils:validate_resume_file:127 - Resume file not found: https://drive.google.com/file/d/1b_KdJvw1-HAF4YPh8UUNY6tysnB3rhKt/view
+2025-10-17 17:02:52 | ERROR    | utils:validate_resume_file:127 - Resume file not found: https://docs.google.com/document/d/1PrKM_RRFtEqvWg7F2G2cQzqjvZE4QzFJaagv93Ve8jQ/edit?usp=sharing
+2025-10-17 17:05:07 | ERROR    | utils:validate_resume_file:127 - Resume file not found: file:///home/yohannes/Downloads/Fullstack%20Developer%20(2).pdf
+2025-10-17 17:05:26 | ERROR    | utils:validate_resume_file:127 - Resume file not found: file:///home/yohannes/Downloads/Fullstack%20Developer%20(2).pdf
+2025-10-17 22:24:48 | INFO     | job_processor:_load_application_history:41 - No existing application history found
+2025-10-17 22:24:48 | INFO     | job_processor:load_jobs_from_json:77 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 22:24:48 | INFO     | job_processor:filter_jobs:156 - Filtered 32 jobs down to 5 jobs
+2025-10-17 22:42:51 | INFO     | job_processor:_load_application_history:41 - No existing application history found
+2025-10-17 22:42:51 | INFO     | job_processor:load_jobs_from_json:77 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 22:42:51 | INFO     | job_processor:filter_jobs:156 - Filtered 32 jobs down to 5 jobs
+2025-10-17 22:42:56 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 22:42:56 | INFO     | job_processor:apply_to_jobs:240 - Processing job 1/3: Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 22:42:56 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 22:42:56 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 22:43:00 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_8348428950615827888_1760730179.png
+2025-10-17 22:43:00 | ERROR    | automation_engine:_click_apply_button:260 - Error clicking apply button: object Locator can't be used in 'await' expression
+2025-10-17 22:43:00 | INFO     | job_processor:apply_to_jobs:263 - Waiting 317.6 seconds before next application...
+2025-10-17 22:46:11 | ERROR    | job_processor:_load_application_history:43 - Error loading application history: 'str' object has no attribute 'value'
+2025-10-17 22:46:11 | INFO     | job_processor:load_jobs_from_json:77 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 22:46:11 | INFO     | job_processor:filter_jobs:156 - Filtered 32 jobs down to 5 jobs
+2025-10-17 22:46:32 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 22:46:32 | INFO     | job_processor:apply_to_jobs:240 - Processing job 1/3: Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 22:46:32 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 22:46:32 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 22:46:42 | ERROR    | automation_engine:apply_to_job:211 - Error applying to job Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_982861473286817667: Timeout 10000ms exceeded.
+2025-10-17 22:46:42 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/error_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_982861473286817667_1760730402.png
+2025-10-17 22:46:42 | ERROR    | job_processor:_save_application_history:52 - Error saving application history: 'str' object has no attribute 'value'
+2025-10-17 22:46:42 | INFO     | job_processor:apply_to_jobs:263 - Waiting 371.6 seconds before next application...
+2025-10-17 22:48:18 | INFO     | job_processor:apply_to_jobs:240 - Processing job 2/3: Notion - Business Development Representative, Enterprise, DACHDublin, Ireland
+2025-10-17 22:48:18 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Business Development Representative, Enterprise, DACHDublin, Ireland
+2025-10-17 22:48:18 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 22:48:28 | ERROR    | automation_engine:apply_to_job:211 - Error applying to job Notion_Business Development Representative, Enterprise, DACHDublin, Ireland_3266435584413136069: Timeout 10000ms exceeded.
+2025-10-17 22:48:28 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/error_Notion_Business Development Representative, Enterprise, DACHDublin, Ireland_3266435584413136069_1760730508.png
+2025-10-17 22:48:28 | INFO     | job_processor:apply_to_jobs:263 - Waiting 511.7 seconds before next application...
+2025-10-17 22:51:55 | INFO     | utils:save_user_profile:88 - Saved user profile to user_profile.json
+2025-10-17 22:51:55 | ERROR    | utils:validate_resume_file:127 - Resume file not found: resumes/john_doe_resume.pdf
+2025-10-17 22:52:09 | INFO     | utils:load_user_profile:67 - Loaded user profile from user_profile.json
+2025-10-17 22:52:09 | INFO     | job_processor:load_jobs_from_json:85 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 22:52:09 | INFO     | job_processor:filter_jobs:164 - Filtered 32 jobs down to 5 jobs
+2025-10-17 22:52:09 | INFO     | job_processor:prioritize_jobs:224 - Prioritized 5 jobs
+2025-10-17 22:52:10 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 22:52:10 | INFO     | job_processor:apply_to_jobs:248 - Processing job 1/1: Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 22:52:10 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 22:52:10 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 22:52:11 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_-2994714300562604916_1760730731.png
+2025-10-17 22:52:11 | INFO     | automation_engine:close_browser:90 - Browser closed successfully
+2025-10-17 22:52:11 | INFO     | job_processor:export_results:399 - Results exported to exports/application_results_20251017_225211.json
+2025-10-17 22:53:02 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 22:53:12 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/debug_page_1760730792.png
+2025-10-17 22:53:13 | INFO     | automation_engine:close_browser:90 - Browser closed successfully
+2025-10-17 22:53:56 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 22:54:09 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/analyzed_page_1760730847.png
+2025-10-17 22:54:09 | INFO     | automation_engine:close_browser:90 - Browser closed successfully
+2025-10-17 22:54:43 | INFO     | utils:load_user_profile:67 - Loaded user profile from user_profile.json
+2025-10-17 22:54:43 | INFO     | job_processor:load_jobs_from_json:85 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 22:54:43 | INFO     | job_processor:filter_jobs:164 - Filtered 32 jobs down to 5 jobs
+2025-10-17 22:54:43 | INFO     | job_processor:prioritize_jobs:224 - Prioritized 5 jobs
+2025-10-17 22:54:44 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 22:54:44 | INFO     | job_processor:apply_to_jobs:248 - Processing job 1/1: Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 22:54:44 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 22:54:44 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 22:54:46 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_1924599211363276022_1760730886.png
+2025-10-17 22:54:46 | INFO     | automation_engine:close_browser:90 - Browser closed successfully
+2025-10-17 22:54:46 | INFO     | job_processor:export_results:399 - Results exported to exports/application_results_20251017_225446.json
+2025-10-17 22:55:11 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 22:55:16 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/test_apply_click_1760730916.png
+2025-10-17 22:55:16 | INFO     | automation_engine:close_browser:90 - Browser closed successfully
+2025-10-17 22:55:46 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 22:55:53 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/comprehensive_test_1760730952.png
+2025-10-17 22:55:57 | INFO     | automation_engine:close_browser:90 - Browser closed successfully
+2025-10-17 22:56:35 | INFO     | utils:load_user_profile:67 - Loaded user profile from user_profile.json
+2025-10-17 22:56:35 | INFO     | job_processor:load_jobs_from_json:85 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 22:56:35 | INFO     | job_processor:filter_jobs:164 - Filtered 32 jobs down to 5 jobs
+2025-10-17 22:56:35 | INFO     | job_processor:prioritize_jobs:224 - Prioritized 5 jobs
+2025-10-17 22:56:36 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 22:56:36 | INFO     | job_processor:apply_to_jobs:248 - Processing job 1/1: Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 22:56:36 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 22:56:36 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 22:56:39 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_3808315468631642053_1760730999.png
+2025-10-17 22:56:46 | INFO     | automation_engine:_click_apply_button:238 - Apply button found and ready
+2025-10-17 22:57:00 | INFO     | job_processor:apply_to_jobs:240 - Processing job 3/3: Notion - Enterprise Sales Development Representative, SydneySydney, Australia
+2025-10-17 22:57:00 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Enterprise Sales Development Representative, SydneySydney, Australia
+2025-10-17 22:57:00 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 22:57:02 | INFO     | automation_engine:_click_apply_button:249 - Successfully clicked Apply button
+2025-10-17 22:57:09 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_Notion_Enterprise Sales Development Representative, SydneySydney, Australia_4929259055819264640_1760731028.png
+2025-10-17 22:57:09 | ERROR    | automation_engine:_click_apply_button:260 - Error clicking apply button: object Locator can't be used in 'await' expression
+2025-10-17 22:57:09 | INFO     | automation_engine:close_browser:90 - Browser closed successfully
+2025-10-17 22:57:11 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/before_submit_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_3808315468631642053_1760731030.png
+2025-10-17 22:57:17 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/final_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_3808315468631642053_1760731036.png
+2025-10-17 22:57:17 | INFO     | automation_engine:close_browser:90 - Browser closed successfully
+2025-10-17 22:57:17 | INFO     | job_processor:export_results:399 - Results exported to exports/application_results_20251017_225717.json
+2025-10-17 22:58:31 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 22:58:31 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Test Job
+2025-10-17 22:58:31 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 22:58:36 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_complete_test_1760731116.png
+2025-10-17 22:58:49 | WARNING  | automation_engine:_click_apply_button:240 - Apply button not found with wait_for_selector, trying alternatives
+2025-10-17 22:58:50 | INFO     | automation_engine:close_browser:90 - Browser closed successfully
+2025-10-17 23:00:09 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 23:00:09 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Business Development Representative
+2025-10-17 23:00:09 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:00:18 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_different_test_1760731218.png
+2025-10-17 23:00:25 | INFO     | automation_engine:_click_apply_button:238 - Apply button found and ready
+2025-10-17 23:00:26 | INFO     | automation_engine:_click_apply_button:249 - Successfully clicked Apply button
+2025-10-17 23:00:36 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/before_submit_different_test_1760731235.png
+2025-10-17 23:00:41 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/final_different_test_1760731241.png
+2025-10-17 23:00:41 | INFO     | automation_engine:close_browser:90 - Browser closed successfully
+2025-10-17 23:02:34 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 23:02:34 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Business Development Representative
+2025-10-17 23:02:34 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:02:36 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_different_test_1760731356.png
+2025-10-17 23:02:39 | INFO     | automation_engine:_click_apply_button:238 - Apply button found and ready
+2025-10-17 23:02:47 | INFO     | automation_engine:_click_apply_button:249 - Successfully clicked Apply button
+2025-10-17 23:02:56 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/before_submit_different_test_1760731375.png
+2025-10-17 23:03:02 | INFO     | automation_engine:_check_application_success:520 - Current URL after submission: https://jobs.ashbyhq.com/notion/aec0c8f3-0c6b-4748-bbe6-11dcb88b4867/application
+2025-10-17 23:03:02 | INFO     | automation_engine:_check_application_success:534 - Success detected by URL pattern: application
+2025-10-17 23:03:02 | INFO     | automation_engine:apply_to_job:203 - Successfully applied to Notion - Business Development Representative
+2025-10-17 23:03:02 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/final_different_test_1760731382.png
+2025-10-17 23:03:02 | INFO     | automation_engine:close_browser:90 - Browser closed successfully
+2025-10-17 23:03:42 | INFO     | utils:load_user_profile:67 - Loaded user profile from user_profile.json
+2025-10-17 23:03:42 | INFO     | job_processor:load_jobs_from_json:86 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 23:03:42 | INFO     | job_processor:filter_jobs:165 - Filtered 32 jobs down to 5 jobs
+2025-10-17 23:03:42 | INFO     | job_processor:prioritize_jobs:225 - Prioritized 5 jobs
+2025-10-17 23:03:43 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 23:03:43 | INFO     | job_processor:apply_to_jobs:249 - Processing job 1/5: Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:03:43 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:03:43 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:03:45 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_5621103121426520939_1760731425.png
+2025-10-17 23:03:48 | INFO     | automation_engine:_click_apply_button:238 - Apply button found and ready
+2025-10-17 23:03:52 | INFO     | automation_engine:_click_apply_button:251 - Successfully clicked Apply button
+2025-10-17 23:04:03 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/before_submit_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_5621103121426520939_1760731442.png
+2025-10-17 23:04:09 | INFO     | automation_engine:_check_application_success:524 - Current URL after submission: https://jobs.ashbyhq.com/notion/86cba9c4-6a8a-4ac3-b43f-baba8f06eb56/application
+2025-10-17 23:04:09 | INFO     | automation_engine:_check_application_success:538 - Success detected by URL pattern: application
+2025-10-17 23:04:09 | INFO     | automation_engine:apply_to_job:203 - Successfully applied to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:04:09 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/final_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_5621103121426520939_1760731449.png
+2025-10-17 23:04:09 | ERROR    | job_processor:_save_application_history:61 - Error saving application history: 'float' object has no attribute 'isoformat'
+2025-10-17 23:04:09 | INFO     | job_processor:apply_to_jobs:272 - Waiting 530.6 seconds before next application...
+2025-10-17 23:11:19 | INFO     | utils:load_user_profile:67 - Loaded user profile from user_profile.json
+2025-10-17 23:11:19 | INFO     | job_processor:load_jobs_from_json:86 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 23:11:19 | INFO     | job_processor:filter_jobs:165 - Filtered 32 jobs down to 5 jobs
+2025-10-17 23:11:19 | INFO     | job_processor:prioritize_jobs:225 - Prioritized 5 jobs
+2025-10-17 23:11:20 | INFO     | automation_engine:setup_browser:77 - Browser setup completed successfully
+2025-10-17 23:11:20 | INFO     | job_processor:apply_to_jobs:249 - Processing job 1/5: Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:11:20 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:11:20 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:11:21 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_-9111375652009328770_1760731881.png
+2025-10-17 23:11:24 | INFO     | automation_engine:_click_apply_button:238 - Apply button found and ready
+2025-10-17 23:11:29 | INFO     | automation_engine:_click_apply_button:251 - Successfully clicked Apply button
+2025-10-17 23:11:40 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/before_submit_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_-9111375652009328770_1760731900.png
+2025-10-17 23:11:46 | INFO     | automation_engine:_check_application_success:524 - Current URL after submission: https://jobs.ashbyhq.com/notion/86cba9c4-6a8a-4ac3-b43f-baba8f06eb56/application
+2025-10-17 23:11:46 | INFO     | automation_engine:_check_application_success:538 - Success detected by URL pattern: application
+2025-10-17 23:11:46 | INFO     | automation_engine:apply_to_job:203 - Successfully applied to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:11:47 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/final_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_-9111375652009328770_1760731906.png
+2025-10-17 23:11:47 | ERROR    | job_processor:_save_application_history:61 - Error saving application history: 'float' object has no attribute 'isoformat'
+2025-10-17 23:11:47 | INFO     | job_processor:apply_to_jobs:272 - Waiting 428.3 seconds before next application...
+2025-10-17 23:13:30 | INFO     | automation_engine:setup_browser:78 - Browser setup completed successfully
+2025-10-17 23:13:30 | INFO     | automation_engine:apply_to_job:130 - Starting application to Notion - Business Development Representative
+2025-10-17 23:13:30 | INFO     | automation_engine:apply_to_job:146 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:13:36 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/initial_different_test_1760732016.png
+2025-10-17 23:13:39 | INFO     | automation_engine:_click_apply_button:239 - Apply button found and ready
+2025-10-17 23:13:44 | INFO     | automation_engine:_click_apply_button:252 - Successfully clicked Apply button
+2025-10-17 23:13:54 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/before_submit_different_test_1760732033.png
+2025-10-17 23:14:00 | INFO     | automation_engine:_check_application_success:525 - Current URL after submission: https://jobs.ashbyhq.com/notion/aec0c8f3-0c6b-4748-bbe6-11dcb88b4867/application
+2025-10-17 23:14:00 | INFO     | automation_engine:_check_application_success:539 - Success detected by URL pattern: application
+2025-10-17 23:14:00 | INFO     | automation_engine:apply_to_job:204 - Successfully applied to Notion - Business Development Representative
+2025-10-17 23:14:00 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/final_different_test_1760732040.png
+2025-10-17 23:14:00 | INFO     | automation_engine:close_browser:91 - Browser closed successfully
+2025-10-17 23:17:36 | INFO     | utils:load_user_profile:67 - Loaded user profile from user_profile.json
+2025-10-17 23:17:36 | INFO     | job_processor:load_jobs_from_json:86 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 23:17:36 | INFO     | job_processor:filter_jobs:165 - Filtered 32 jobs down to 5 jobs
+2025-10-17 23:17:36 | INFO     | job_processor:prioritize_jobs:225 - Prioritized 5 jobs
+2025-10-17 23:17:36 | INFO     | automation_engine:setup_browser:78 - Browser setup completed successfully
+2025-10-17 23:17:36 | INFO     | job_processor:apply_to_jobs:249 - Processing job 1/1: Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:17:36 | INFO     | automation_engine:apply_to_job:130 - Starting application to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:17:36 | INFO     | automation_engine:apply_to_job:146 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:17:39 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/initial_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_6433359143090547562_1760732259.png
+2025-10-17 23:17:42 | INFO     | automation_engine:_click_apply_button:239 - Apply button found and ready
+2025-10-17 23:17:48 | INFO     | automation_engine:_click_apply_button:252 - Successfully clicked Apply button
+2025-10-17 23:17:59 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/before_submit_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_6433359143090547562_1760732279.png
+2025-10-17 23:18:06 | INFO     | automation_engine:_check_application_success:525 - Current URL after submission: https://jobs.ashbyhq.com/notion/86cba9c4-6a8a-4ac3-b43f-baba8f06eb56/application
+2025-10-17 23:18:06 | INFO     | automation_engine:_check_application_success:539 - Success detected by URL pattern: application
+2025-10-17 23:18:06 | INFO     | automation_engine:apply_to_job:204 - Successfully applied to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:18:06 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/final_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_6433359143090547562_1760732286.png
+2025-10-17 23:18:06 | INFO     | automation_engine:close_browser:91 - Browser closed successfully
+2025-10-17 23:18:06 | INFO     | job_processor:export_results:400 - Results exported to exports/application_results_20251017_231806.json
+2025-10-17 23:18:55 | INFO     | job_processor:apply_to_jobs:249 - Processing job 2/5: Notion - Business Development Representative, Enterprise, DACHDublin, Ireland
+2025-10-17 23:18:55 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Business Development Representative, Enterprise, DACHDublin, Ireland
+2025-10-17 23:18:55 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:18:57 | INFO     | utils:load_user_profile:67 - Loaded user profile from user_profile.json
+2025-10-17 23:18:57 | INFO     | job_processor:load_jobs_from_json:86 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 23:18:57 | INFO     | job_processor:filter_jobs:165 - Filtered 32 jobs down to 5 jobs
+2025-10-17 23:18:57 | INFO     | job_processor:prioritize_jobs:225 - Prioritized 5 jobs
+2025-10-17 23:18:58 | INFO     | automation_engine:setup_browser:78 - Browser setup completed successfully
+2025-10-17 23:18:58 | INFO     | job_processor:apply_to_jobs:249 - Processing job 1/1: Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:18:58 | INFO     | automation_engine:close_browser:91 - Browser closed successfully
+2025-10-17 23:19:01 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_Notion_Business Development Representative, Enterprise, DACHDublin, Ireland_7469749097286039268_1760732341.png
+2025-10-17 23:19:04 | INFO     | automation_engine:_click_apply_button:238 - Apply button found and ready
+2025-10-17 23:19:07 | INFO     | automation_engine:_click_apply_button:251 - Successfully clicked Apply button
+2025-10-17 23:19:18 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/before_submit_Notion_Business Development Representative, Enterprise, DACHDublin, Ireland_7469749097286039268_1760732358.png
+2025-10-17 23:19:24 | INFO     | automation_engine:_check_application_success:524 - Current URL after submission: https://jobs.ashbyhq.com/notion/aec0c8f3-0c6b-4748-bbe6-11dcb88b4867/application
+2025-10-17 23:19:24 | INFO     | automation_engine:_check_application_success:538 - Success detected by URL pattern: application
+2025-10-17 23:19:24 | INFO     | automation_engine:apply_to_job:203 - Successfully applied to Notion - Business Development Representative, Enterprise, DACHDublin, Ireland
+2025-10-17 23:19:25 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/final_Notion_Business Development Representative, Enterprise, DACHDublin, Ireland_7469749097286039268_1760732364.png
+2025-10-17 23:19:25 | ERROR    | job_processor:_save_application_history:61 - Error saving application history: 'float' object has no attribute 'isoformat'
+2025-10-17 23:19:25 | INFO     | job_processor:apply_to_jobs:272 - Waiting 365.9 seconds before next application...
+2025-10-17 23:19:58 | INFO     | utils:load_user_profile:67 - Loaded user profile from user_profile.json
+2025-10-17 23:19:58 | INFO     | job_processor:load_jobs_from_json:86 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 23:19:58 | INFO     | job_processor:filter_jobs:165 - Filtered 32 jobs down to 5 jobs
+2025-10-17 23:19:58 | INFO     | job_processor:prioritize_jobs:225 - Prioritized 5 jobs
+2025-10-17 23:19:59 | INFO     | automation_engine:setup_browser:78 - Browser setup completed successfully
+2025-10-17 23:19:59 | INFO     | job_processor:apply_to_jobs:249 - Processing job 1/1: Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:19:59 | INFO     | automation_engine:close_browser:91 - Browser closed successfully
+2025-10-17 23:20:21 | INFO     | utils:load_user_profile:67 - Loaded user profile from user_profile.json
+2025-10-17 23:20:21 | INFO     | job_processor:load_jobs_from_json:89 - Loaded 32 jobs from ../job-scraper/final_startup_jobs_1760384507.json
+2025-10-17 23:20:21 | INFO     | job_processor:filter_jobs:168 - Filtered 32 jobs down to 5 jobs
+2025-10-17 23:20:21 | INFO     | job_processor:prioritize_jobs:228 - Prioritized 5 jobs
+2025-10-17 23:20:22 | INFO     | automation_engine:setup_browser:78 - Browser setup completed successfully
+2025-10-17 23:20:22 | INFO     | job_processor:apply_to_jobs:252 - Processing job 1/1: Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:20:22 | INFO     | automation_engine:apply_to_job:130 - Starting application to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:20:22 | INFO     | automation_engine:apply_to_job:146 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:20:24 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/initial_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_-1074900278048419538_1760732424.png
+2025-10-17 23:20:37 | INFO     | automation_engine:_click_apply_button:239 - Apply button found and ready
+2025-10-17 23:20:39 | INFO     | automation_engine:_click_apply_button:252 - Successfully clicked Apply button
+2025-10-17 23:20:48 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/before_submit_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_-1074900278048419538_1760732447.png
+2025-10-17 23:20:54 | INFO     | automation_engine:_check_application_success:525 - Current URL after submission: https://jobs.ashbyhq.com/notion/86cba9c4-6a8a-4ac3-b43f-baba8f06eb56/application
+2025-10-17 23:20:54 | INFO     | automation_engine:_check_application_success:539 - Success detected by URL pattern: application
+2025-10-17 23:20:54 | INFO     | automation_engine:apply_to_job:204 - Successfully applied to Notion - Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California
+2025-10-17 23:20:54 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/final_Notion_Implementation Project Manager, Managed Service Provider (Contract)San Francisco, California_-1074900278048419538_1760732454.png
+2025-10-17 23:20:54 | INFO     | automation_engine:close_browser:91 - Browser closed successfully
+2025-10-17 23:20:54 | INFO     | job_processor:export_results:403 - Results exported to exports/application_results_20251017_232054.json
+2025-10-17 23:25:31 | INFO     | job_processor:apply_to_jobs:249 - Processing job 3/5: Notion - Enterprise Sales Development Representative, SydneySydney, Australia
+2025-10-17 23:25:31 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Enterprise Sales Development Representative, SydneySydney, Australia
+2025-10-17 23:25:31 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:25:33 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_Notion_Enterprise Sales Development Representative, SydneySydney, Australia_4797988546266629118_1760732733.png
+2025-10-17 23:25:36 | INFO     | automation_engine:_click_apply_button:238 - Apply button found and ready
+2025-10-17 23:25:39 | INFO     | automation_engine:_click_apply_button:251 - Successfully clicked Apply button
+2025-10-17 23:25:50 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/before_submit_Notion_Enterprise Sales Development Representative, SydneySydney, Australia_4797988546266629118_1760732749.png
+2025-10-17 23:25:56 | INFO     | automation_engine:_check_application_success:524 - Current URL after submission: https://jobs.ashbyhq.com/notion/a206e70a-8a01-48c4-98bc-ac61b34b7723/application
+2025-10-17 23:25:56 | INFO     | automation_engine:_check_application_success:538 - Success detected by URL pattern: application
+2025-10-17 23:25:56 | INFO     | automation_engine:apply_to_job:203 - Successfully applied to Notion - Enterprise Sales Development Representative, SydneySydney, Australia
+2025-10-17 23:25:56 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/final_Notion_Enterprise Sales Development Representative, SydneySydney, Australia_4797988546266629118_1760732756.png
+2025-10-17 23:25:56 | ERROR    | job_processor:_save_application_history:61 - Error saving application history: 'float' object has no attribute 'isoformat'
+2025-10-17 23:25:56 | INFO     | job_processor:apply_to_jobs:272 - Waiting 411.6 seconds before next application...
+2025-10-17 23:32:48 | INFO     | job_processor:apply_to_jobs:249 - Processing job 4/5: Notion - Outbound Business Development Representative - AMERSan Francisco, California
+2025-10-17 23:32:48 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Outbound Business Development Representative - AMERSan Francisco, California
+2025-10-17 23:32:48 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:32:50 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_Notion_Outbound Business Development Representative - AMERSan Francisco, California_-4076616068204285037_1760733169.png
+2025-10-17 23:32:53 | INFO     | automation_engine:_click_apply_button:238 - Apply button found and ready
+2025-10-17 23:32:54 | INFO     | automation_engine:_click_apply_button:251 - Successfully clicked Apply button
+2025-10-17 23:33:04 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/before_submit_Notion_Outbound Business Development Representative - AMERSan Francisco, California_-4076616068204285037_1760733183.png
+2025-10-17 23:33:11 | INFO     | automation_engine:_check_application_success:524 - Current URL after submission: https://jobs.ashbyhq.com/notion/b21fef72-4864-4a3e-a627-91557a0f8a36/application
+2025-10-17 23:33:11 | INFO     | automation_engine:_check_application_success:538 - Success detected by URL pattern: application
+2025-10-17 23:33:11 | INFO     | automation_engine:apply_to_job:203 - Successfully applied to Notion - Outbound Business Development Representative - AMERSan Francisco, California
+2025-10-17 23:33:11 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/final_Notion_Outbound Business Development Representative - AMERSan Francisco, California_-4076616068204285037_1760733191.png
+2025-10-17 23:33:11 | ERROR    | job_processor:_save_application_history:61 - Error saving application history: 'float' object has no attribute 'isoformat'
+2025-10-17 23:33:11 | INFO     | job_processor:apply_to_jobs:272 - Waiting 448.3 seconds before next application...
+2025-10-17 23:34:23 | INFO     | automation_engine:setup_browser:78 - Browser setup completed successfully
+2025-10-17 23:34:23 | INFO     | automation_engine:apply_to_job:175 - Starting application to Notion - Business Development Representative
+2025-10-17 23:34:23 | INFO     | automation_engine:apply_to_job:191 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:34:31 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/initial_different_test_1760733270.png
+2025-10-17 23:34:34 | INFO     | automation_engine:_click_apply_button:299 - Apply button found and ready
+2025-10-17 23:34:39 | INFO     | automation_engine:_click_apply_button:312 - Successfully clicked Apply button
+2025-10-17 23:35:39 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/before_submit_different_test_1760733338.png
+2025-10-17 23:36:00 | INFO     | automation_engine:_check_application_success:591 - Current URL after submission: https://jobs.ashbyhq.com/notion/aec0c8f3-0c6b-4748-bbe6-11dcb88b4867/application
+2025-10-17 23:36:00 | INFO     | automation_engine:_check_application_success:605 - Success detected by URL pattern: application
+2025-10-17 23:36:00 | INFO     | automation_engine:apply_to_job:264 - Successfully applied to Notion - Business Development Representative
+2025-10-17 23:36:00 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/final_different_test_1760733360.png
+2025-10-17 23:36:00 | INFO     | automation_engine:close_browser:91 - Browser closed successfully
+2025-10-17 23:39:53 | INFO     | automation_engine:setup_browser:78 - Browser setup completed successfully
+2025-10-17 23:39:53 | INFO     | automation_engine:apply_to_job:175 - Starting application to Color - Full Stack Software Engineer II
+2025-10-17 23:39:53 | INFO     | automation_engine:apply_to_job:191 - Detected ATS: careerpuck, Complexity: medium
+2025-10-17 23:40:02 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/initial_color_test_1760733601.png
+2025-10-17 23:40:15 | WARNING  | automation_engine:_click_apply_button:301 - Apply button not found with wait_for_selector, trying alternatives
+2025-10-17 23:40:15 | INFO     | automation_engine:_click_apply_button:335 - Successfully clicked Apply button with pattern: button:has-text("Apply")
+2025-10-17 23:40:33 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/before_submit_color_test_1760733632.png
+2025-10-17 23:40:39 | INFO     | job_processor:apply_to_jobs:249 - Processing job 5/5: Notion - Outbound Business Development Representative - AMERNew York, New York
+2025-10-17 23:40:39 | INFO     | automation_engine:apply_to_job:129 - Starting application to Notion - Outbound Business Development Representative - AMERNew York, New York
+2025-10-17 23:40:39 | INFO     | automation_engine:apply_to_job:145 - Detected ATS: ashbyhq, Complexity: easy
+2025-10-17 23:40:46 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/initial_Notion_Outbound Business Development Representative - AMERNew York, New York_3767557670295683254_1760733646.png
+2025-10-17 23:40:49 | INFO     | automation_engine:_click_apply_button:238 - Apply button found and ready
+2025-10-17 23:40:51 | INFO     | automation_engine:_click_apply_button:251 - Successfully clicked Apply button
+2025-10-17 23:40:56 | INFO     | automation_engine:_check_application_success:591 - Current URL after submission: https://app.careerpuck.com/job-board/color/job/d770b3aa-f5c1-4482-b647-ccb98684889e
+2025-10-17 23:40:56 | INFO     | automation_engine:_check_application_success:613 - Success detected by text indicator: Success
+2025-10-17 23:40:56 | INFO     | automation_engine:apply_to_job:264 - Successfully applied to Color - Full Stack Software Engineer II
+2025-10-17 23:40:57 | INFO     | automation_engine:take_screenshot:106 - Screenshot saved: screenshots/final_color_test_1760733656.png
+2025-10-17 23:40:57 | INFO     | automation_engine:close_browser:91 - Browser closed successfully
+2025-10-17 23:41:00 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/before_submit_Notion_Outbound Business Development Representative - AMERNew York, New York_3767557670295683254_1760733659.png
+2025-10-17 23:41:06 | INFO     | automation_engine:_check_application_success:524 - Current URL after submission: https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13/application
+2025-10-17 23:41:06 | INFO     | automation_engine:_check_application_success:538 - Success detected by URL pattern: application
+2025-10-17 23:41:06 | INFO     | automation_engine:apply_to_job:203 - Successfully applied to Notion - Outbound Business Development Representative - AMERNew York, New York
+2025-10-17 23:41:06 | INFO     | automation_engine:take_screenshot:105 - Screenshot saved: screenshots/final_Notion_Outbound Business Development Representative - AMERNew York, New York_3767557670295683254_1760733666.png
+2025-10-17 23:41:06 | ERROR    | job_processor:_save_application_history:61 - Error saving application history: 'float' object has no attribute 'isoformat'
+2025-10-17 23:41:06 | INFO     | automation_engine:close_browser:90 - Browser closed successfully

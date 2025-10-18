@@ -1,0 +1,30 @@
+# Browser settings
+HEADLESS=true
+BROWSER_TIMEOUT=30000
+PAGE_TIMEOUT=10000
+
+# Application limits
+MAX_APPLICATIONS_PER_DAY=10
+MIN_DELAY_BETWEEN_APPLICATIONS=300
+MAX_DELAY_BETWEEN_APPLICATIONS=600
+
+# Retry settings
+MAX_RETRIES=3
+RETRY_DELAY=60
+
+# Screenshot settings
+SCREENSHOT_ON_ERROR=true
+SCREENSHOT_DIR=screenshots
+
+# User agent rotation
+ROTATE_USER_AGENTS=true
+
+# User profile (update with your information)
+USER_FIRST_NAME=John
+USER_LAST_NAME=Doe
+USER_EMAIL=john.doe@example.com
+USER_PHONE=+1-555-123-4567
+USER_LINKEDIN=https://linkedin.com/in/johndoe
+USER_PORTFOLIO=https://johndoe.dev
+RESUME_PATH=resume.pdf
+
